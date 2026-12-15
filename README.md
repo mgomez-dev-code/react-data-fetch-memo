@@ -1,7 +1,7 @@
 # React Data Fetch + useMemo (Vite + TypeScript)
 
 [![Vercel](https://img.shields.io/badge/Deploy-Vercel-black)](https://react-data-fetch-memo.vercel.app)
-![React](https://img.shields.io/badge/React-18-61DAFB)
+![React](https://img.shields.io/badge/React-19-61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF)
 ![Vercel Deploy](https://deploy-badge.vercel.app/vercel/react-data-fetch-memo)
@@ -141,7 +141,7 @@ npm run preview
 
 - In development, React StrictMode **intentionally double-invokes renders**
 - This is expected and helps surface unsafe side effects
-- **Production builds render only once**
+- **StrictMode's extra render checks are development-only**
 
 This project is StrictMode-safe.
 
